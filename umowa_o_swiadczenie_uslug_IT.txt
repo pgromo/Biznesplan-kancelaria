@@ -1,0 +1,211 @@
+UMOWA O ŚWIADCZENIE USŁUG INFORMATYCZNYCH
+nr KP/2026/IT/042
+
+zawarta w Warszawie, dnia 5 kwietnia 2026 r., pomiędzy:
+
+1. ZAMAWIAJĄCYM:
+   Kancelaria Prawna „Nowak & Wspólnicy" Spółka Partnerska
+   ul. Królewska 15/3, 00-103 Warszawa
+   NIP: 525-000-11-22, REGON: 012345678
+   wpisana do rejestru przedsiębiorców KRS pod nr 0000123456
+   reprezentowana przez: adw. Marka Nowaka – Partnera Zarządzającego
+   (zwaną dalej „Zamawiającym")
+
+a
+
+2. WYKONAWCĄ:
+   TechSolutions Sp. z o.o.
+   ul. Puławska 200, 02-670 Warszawa
+   NIP: 521-999-88-77, REGON: 987654321
+   wpisana do rejestru przedsiębiorców KRS pod nr 0000654321
+   reprezentowana przez: Jana Wiśniewskiego – Prezesa Zarządu
+   (zwaną dalej „Wykonawcą")
+
+zwanymi łącznie „Stronami".
+
+§ 1. PRZEDMIOT UMOWY
+
+1. Zamawiający zleca, a Wykonawca zobowiązuje się do świadczenia usług informatycznych
+   obejmujących:
+   a) wdrożenie i konfigurację systemu zarządzania dokumentami prawnymi (Legal DMS),
+   b) integrację systemu DMS z istniejącą infrastrukturą IT Zamawiającego,
+   c) migrację danych z dotychczasowego systemu (ok. 50 000 dokumentów),
+   d) szkolenie pracowników Zamawiającego (20 osób) w wymiarze 16 godzin,
+   e) świadczenie wsparcia technicznego (helpdesk) przez 12 miesięcy od odbioru systemu.
+
+2. Szczegółowy zakres prac określa Załącznik nr 1 – Specyfikacja Techniczna,
+   stanowiący integralną część niniejszej umowy.
+
+§ 2. TERMIN REALIZACJI
+
+1. Wykonawca zobowiązuje się do realizacji prac w następujących etapach:
+   - Etap I (wdrożenie i konfiguracja): do dnia 30 czerwca 2026 r.
+   - Etap II (migracja danych): do dnia 31 lipca 2026 r.
+   - Etap III (szkolenia i odbiór): do dnia 15 sierpnia 2026 r.
+
+2. Wykonawca niezwłocznie powiadomi Zamawiającego o wszelkich okolicznościach
+   mogących wpłynąć na opóźnienie realizacji etapów.
+
+3. Za każdy dzień opóźnienia w stosunku do terminów wskazanych w ust. 1
+   Zamawiający może naliczyć karę umowną w wysokości 0,5% wartości wynagrodzenia
+   brutto za dany etap, nie więcej jednak niż 10% tej wartości.
+
+§ 3. WYNAGRODZENIE I WARUNKI PŁATNOŚCI
+
+1. Strony ustalają wynagrodzenie ryczałtowe Wykonawcy w łącznej kwocie:
+   120 000,00 PLN netto (słownie: sto dwadzieścia tysięcy złotych 00/100)
+   powiększone o należny podatek VAT według stawki obowiązującej w dniu wystawienia
+   faktury (obecnie 23%), co daje kwotę 147 600,00 PLN brutto.
+
+2. Wynagrodzenie płatne jest w następujących transzach:
+   a) 30% wynagrodzenia netto (36 000 PLN + VAT) – zaliczka, płatna w ciągu 7 dni
+      od podpisania umowy,
+   b) 40% wynagrodzenia netto (48 000 PLN + VAT) – po podpisaniu protokołu odbioru
+      Etapu II,
+   c) 30% wynagrodzenia netto (36 000 PLN + VAT) – po podpisaniu końcowego protokołu
+      odbioru Etapu III.
+
+3. Płatności dokonywane będą przelewem na rachunek bankowy Wykonawcy:
+   PKO Bank Polski S.A., nr rachunku: 12 1020 1234 0000 5678 9012 3456
+   w terminie 14 dni od dnia doręczenia prawidłowo wystawionej faktury VAT.
+
+4. W przypadku opóźnienia w płatności Wykonawcy przysługują odsetki ustawowe za
+   opóźnienie w transakcjach handlowych, zgodnie z ustawą z dnia 8 marca 2013 r.
+
+§ 4. PRAWA WŁASNOŚCI INTELEKTUALNEJ
+
+1. Wykonawca oświadcza, że wszelkie wdrażane oprogramowanie stanowi własność
+   podmiotów trzecich (licencjodawców) i jest udostępniane Zamawiającemu wyłącznie
+   na podstawie licencji opisanej w Załączniku nr 2.
+
+2. Wszelkie utwory, skrypty, konfiguracje i dokumentacja wytworzone przez Wykonawcę
+   wyłącznie na potrzeby niniejszej umowy stają się własnością Zamawiającego z chwilą
+   zapłaty ostatniej transzy wynagrodzenia, w zakresie wszystkich pól eksploatacji
+   znanych w dniu zawarcia umowy, w tym: utrwalania, kopiowania, modyfikowania
+   i rozpowszechniania.
+
+3. Wykonawca udziela Zamawiającemu niewyłącznej, nieodpłatnej licencji na
+   korzystanie z oprogramowania systemowego na czas nieokreślony, ograniczonej
+   do jednej lokalizacji Zamawiającego.
+
+§ 5. POUFNOŚĆ
+
+1. Wykonawca zobowiązuje się do zachowania w tajemnicy wszelkich informacji
+   uzyskanych w związku z realizacją niniejszej umowy, w szczególności dotyczących
+   danych klientów Zamawiającego, struktury organizacyjnej kancelarii, stosowanych
+   procedur prawnych oraz treści dokumentów prawnych.
+
+2. Obowiązek poufności obowiązuje przez czas trwania umowy oraz przez okres
+   5 (pięciu) lat po jej wygaśnięciu lub rozwiązaniu.
+
+3. Wykonawca zobowiązuje się do podpisania odrębnej umowy powierzenia przetwarzania
+   danych osobowych (DPA) przed przystąpieniem do migracji danych.
+
+4. Naruszenie obowiązku poufności uprawnia Zamawiającego do żądania kary umownej
+   w wysokości 50 000,00 PLN za każde stwierdzone naruszenie.
+
+§ 6. OCHRONA DANYCH OSOBOWYCH (RODO)
+
+1. W zakresie, w jakim Wykonawca będzie przetwarzał dane osobowe w imieniu
+   Zamawiającego, Strony zawrą odrębną umowę powierzenia przetwarzania danych
+   osobowych, zgodnie z art. 28 Rozporządzenia Parlamentu Europejskiego i Rady (UE)
+   2016/679 (RODO).
+
+2. Wykonawca zobowiązuje się do wdrożenia odpowiednich środków technicznych
+   i organizacyjnych zapewniających ochronę przetwarzanych danych osobowych.
+
+3. Dane osobowe przetwarzane będą wyłącznie w celu realizacji niniejszej umowy.
+
+§ 7. ODPOWIEDZIALNOŚĆ
+
+1. Wykonawca ponosi odpowiedzialność za nienależyte wykonanie lub niewykonanie
+   umowy na zasadach określonych w Kodeksie cywilnym.
+
+2. Łączna odpowiedzialność odszkodowawcza Wykonawcy z tytułu niniejszej umowy
+   ograniczona jest do kwoty równej 100% wynagrodzenia netto określonego w § 3 ust. 1
+   (tj. 120 000 PLN), z wyłączeniem szkód wyrządzonych umyślnie.
+
+3. Wykonawca nie ponosi odpowiedzialności za utratę danych wynikającą z wad
+   istniejącej infrastruktury Zamawiającego, o których Zamawiający nie poinformował
+   Wykonawcy przed podpisaniem umowy.
+
+§ 8. ZAKAZ KONKURENCJI
+
+1. W czasie trwania umowy Wykonawca zobowiązuje się do nieświadczenia usług
+   tożsamych z przedmiotem niniejszej umowy na rzecz bezpośrednich konkurentów
+   Zamawiającego, tj. kancelarii prawnych prowadzących działalność na terenie
+   m.st. Warszawy.
+
+2. Przez okres 12 miesięcy po wygaśnięciu umowy Wykonawca zobowiązuje się
+   do nieprzejmowania pracowników Zamawiającego do pracy lub współpracy.
+
+UWAGA: Brak postanowienia o wynagrodzeniu za zakaz konkurencji – potencjalnie
+niezgodne z zasadami prawa pracy, jeśli zakaz dotyczył pracowników Wykonawcy.
+
+§ 9. SIŁA WYŻSZA
+
+1. Żadna ze Stron nie ponosi odpowiedzialności za niewykonanie lub nienależyte
+   wykonanie zobowiązań wynikających z niniejszej umowy, jeżeli jest to spowodowane
+   siłą wyższą, rozumianą jako zdarzenia o charakterze zewnętrznym, niemożliwe do
+   przewidzenia i zapobieżenia, w szczególności: działania wojenne, klęski żywiołowe,
+   strajki generalne, ataki cybernetyczne o charakterze państwowym.
+
+2. Strona dotknięta siłą wyższą zobowiązana jest niezwłocznie, nie później niż
+   w ciągu 3 dni roboczych, powiadomić drugą Stronę o zaistnieniu siły wyższej
+   i przewidywanym czasie jej trwania.
+
+3. Jeżeli siła wyższa trwa dłużej niż 30 dni, każda ze Stron ma prawo rozwiązać
+   umowę z zachowaniem 14-dniowego okresu wypowiedzenia.
+
+§ 10. ROZWIĄZANIE UMOWY
+
+1. Każda ze Stron może rozwiązać umowę z zachowaniem 30-dniowego okresu
+   wypowiedzenia złożonego na piśmie pod rygorem nieważności.
+
+2. Zamawiający może rozwiązać umowę ze skutkiem natychmiastowym w przypadku:
+   a) opóźnienia Wykonawcy w realizacji któregokolwiek etapu o więcej niż 14 dni,
+   b) istotnego naruszenia przez Wykonawcę postanowień § 5 lub § 6,
+   c) trzykrotnego wezwania Wykonawcy do usunięcia wad bez skutku.
+
+3. W przypadku rozwiązania umowy z winy Wykonawcy, Zamawiającemu przysługuje
+   prawo do zachowania wpłaconej zaliczki oraz żądania kary umownej w wysokości
+   20% całkowitego wynagrodzenia brutto.
+
+§ 11. PRAWO WŁAŚCIWE I ROZSTRZYGANIE SPORÓW
+
+1. Niniejsza umowa podlega prawu polskiemu.
+
+2. Wszelkie spory wynikające z niniejszej umowy lub pozostające w związku z nią
+   Strony zobowiązują się w pierwszej kolejności rozstrzygać polubownie w terminie
+   30 dni od dnia zgłoszenia sporu przez jedną ze Stron.
+
+3. W przypadku braku porozumienia spory będą rozstrzygane przez Sąd Arbitrażowy
+   przy Krajowej Izbie Gospodarczej w Warszawie według Regulaminu tego Sądu.
+
+§ 12. POSTANOWIENIA KOŃCOWE
+
+1. Wszelkie zmiany niniejszej umowy wymagają formy pisemnej pod rygorem nieważności.
+
+2. Jeżeli którekolwiek postanowienie niniejszej umowy okaże się nieważne, pozostałe
+   postanowienia pozostają w mocy.
+
+3. W sprawach nieuregulowanych niniejszą umową zastosowanie mają przepisy
+   Kodeksu cywilnego oraz innych właściwych przepisów prawa polskiego.
+
+4. Umowę sporządzono w dwóch jednobrzmiących egzemplarzach, po jednym dla każdej
+   ze Stron.
+
+ZAŁĄCZNIKI:
+- Załącznik nr 1: Specyfikacja Techniczna
+- Załącznik nr 2: Warunki Licencji Oprogramowania
+- Załącznik nr 3: Umowa Powierzenia Przetwarzania Danych Osobowych (do podpisania
+  przed przystąpieniem do migracji danych)
+
+PODPISY:
+
+ZAMAWIAJĄCY:                              WYKONAWCA:
+adw. Marek Nowak                          Jan Wiśniewski
+Partner Zarządzający                      Prezes Zarządu
+Kancelaria Prawna „Nowak & Wspólnicy"     TechSolutions Sp. z o.o.
+
+.....................................     .....................................
